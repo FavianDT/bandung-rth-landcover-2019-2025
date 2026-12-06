@@ -6,8 +6,8 @@ Proyek penginderaan jauh (*remote sensing*) untuk memantau dinamika perubahan tu
 
 | Kategori Tutupan Lahan | Luas 2019 (Hektar) | Luas 2025 (Hektar) | Perubahan (Hektar) |
 | :--- | :---: | :---: | :---: |
-| **Ruang Terbuka Hijau (NDVI > 0.3)** | *Isi angka* | *Isi angka* | *Isi selisih* |
-| **Lahan Terbangun (NDBI > 0.0)** | *Isi angka* | *Isi angka* | *Isi selisih* |
+| **Ruang Terbuka Hijau (NDVI > 0.3)** | 1,407.07 | 1,641.06 | +233.99 |
+| **Lahan Terbangun (NDBI > 0.0)** | 2,285.25 | 2,091.75 | -193.50 |
 
 ## 🗺️ Peta Perbandingan Spasial
 ![Peta Perbandingan NDVI dan NDBI Bandung](results/Peta_Perbandingan_Bandung_2019_2025.png)
